@@ -7,6 +7,7 @@
 - 当前版本：**v1.0**
 - 适用游戏：Steam 版，build 27263398
 - 下载：[Releases 页面](https://github.com/iownmmiku/PUKEY-Amiya-Mod/releases/latest) 里的 `AmiyaMod_v1.0.zip`（约 317 MB）
+- Nexus Mods 页面：[Amiya (Arknights) - Goddess Replacer](https://www.nexusmods.com/drunkengoddessreflux/mods/65)
 
 ## 替换内容
 
@@ -109,6 +110,7 @@ Replaces the goddess in PUKEY GODDESS SHOT TRICK with Amiya from Arknights, in h
 - Version: **v1.0**
 - Game: Steam, build 27263398
 - Download: `AmiyaMod_v1.0.zip` (about 317 MB) on the [Releases page](https://github.com/iownmmiku/PUKEY-Amiya-Mod/releases/latest)
+- Nexus Mods page: [Amiya (Arknights) - Goddess Replacer](https://www.nexusmods.com/drunkengoddessreflux/mods/65)
 
 ### What is replaced
 
